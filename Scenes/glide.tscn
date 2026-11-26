@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://djk58iarwbaxi"]
+
+[ext_resource type="Script" uid="uid://dwya1g18wryf5" path="res://Scenes/player.gd" id="1_elqy3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ce5me"]
+size = Vector2(368, 29)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2tox5"]
+size = Vector2(24, 46)
+
+[node name="Glide" type="Node2D" unique_id=1944126329]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=12302396]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=929628313]
+position = Vector2(208, 151.5)
+shape = SubResource("RectangleShape2D_ce5me")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=350499573]
+offset_left = 23.0
+offset_top = 137.0
+offset_right = 393.0
+offset_bottom = 168.0
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1366754949]
+position = Vector2(749, 369)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=731462157]
+position = Vector2(208, 151.5)
+shape = SubResource("RectangleShape2D_ce5me")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D2" unique_id=1164774851]
+offset_left = 23.0
+offset_top = 137.0
+offset_right = 393.0
+offset_bottom = 168.0
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=21014749]
+script = ExtResource("1_elqy3")
+
+[node name="Body" type="ColorRect" parent="Player" unique_id=1679670051]
+offset_left = 347.0
+offset_top = 92.0
+offset_right = 370.0
+offset_bottom = 138.0
+color = Color(0.6039727, 0.542108, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Body" unique_id=1309608925]
+position = Vector2(11, 23)
+shape = SubResource("RectangleShape2D_2tox5")
+
+[node name="Leaf" type="ColorRect" parent="Player" unique_id=307899381]
+offset_left = 327.0
+offset_top = 75.0
+offset_right = 391.0
+offset_bottom = 91.0
+color = Color(0.0332924, 0.58645326, 1.92523e-07, 1)

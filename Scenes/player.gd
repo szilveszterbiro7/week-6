@@ -1,0 +1,29 @@
+extends CharacterBody2D
+
+
+@export var move_speed:=220
+@export var jump_speed:=400
+@export var gravity:=1100
+@export var glide_fall_speed:=65
+
+@onready var leaf: ColorRect=$Leaf
+@onready var spawn_position:=global_position
+
+func _ready()->void:
+	leaf.hide()
+func physics_process(delta: float)->void:
+	var direction:=Input.get_axis("left","right")
+	velocity.x=direction*move_speed
+	if is_on_floor() and Input.is_action_just_pressed("jump"):
+		velocity.y=-jump_speed
+	else:
+		velocity.y+=gravity*delta
+	var gliding:=(not is_on_floor() and velocity.y>0 and Input.is_action_just_pressed("jump"))
+	if gliding:
+		velocity.y=minf(velocity.y, glide_fall_speed)
+	move_and_slide()
+	leaf.visible=gliding and not is_on_floor()
+	if global_position.y>700:
+		global_position=spawn_position
+		velocity=Vector2.ZERO
+		leaf.hide()
