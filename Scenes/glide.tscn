@@ -45,13 +45,13 @@ offset_right = 370.0
 offset_bottom = 138.0
 color = Color(0.6039727, 0.542108, 0, 1)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Body" unique_id=1309608925]
-position = Vector2(11, 23)
-shape = SubResource("RectangleShape2D_2tox5")
-
 [node name="Leaf" type="ColorRect" parent="Player" unique_id=307899381]
 offset_left = 327.0
 offset_top = 75.0
 offset_right = 391.0
 offset_bottom = 91.0
 color = Color(0.0332924, 0.58645326, 1.92523e-07, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1309608925]
+position = Vector2(358, 115)
+shape = SubResource("RectangleShape2D_2tox5")

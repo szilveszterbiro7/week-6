@@ -11,14 +11,14 @@ extends CharacterBody2D
 
 func _ready()->void:
 	leaf.hide()
-func physics_process(delta: float)->void:
+func _physics_process(delta: float)->void:
 	var direction:=Input.get_axis("left","right")
 	velocity.x=direction*move_speed
 	if is_on_floor() and Input.is_action_just_pressed("jump"):
 		velocity.y=-jump_speed
 	else:
 		velocity.y+=gravity*delta
-	var gliding:=(not is_on_floor() and velocity.y>0 and Input.is_action_just_pressed("jump"))
+	var gliding:=not is_on_floor() and velocity.y>0 and Input.is_action_pressed("jump")
 	if gliding:
 		velocity.y=minf(velocity.y, glide_fall_speed)
 	move_and_slide()
