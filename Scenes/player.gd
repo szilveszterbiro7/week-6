@@ -6,7 +6,7 @@ extends CharacterBody2D
 @export var gravity:=1100
 @export var glide_fall_speed:=65
 
-@onready var leaf: ColorRect=$Leaf
+@onready var leaf: TextureRect=$Leaf
 @onready var spawn_position:=global_position
 
 func _ready()->void:
@@ -23,7 +23,10 @@ func _physics_process(delta: float)->void:
 		velocity.y=minf(velocity.y, glide_fall_speed)
 	move_and_slide()
 	leaf.visible=gliding and not is_on_floor()
-	if global_position.y>700:
-		global_position=spawn_position
-		velocity=Vector2.ZERO
-		leaf.hide()
+	if global_position.y>700 or Input.is_action_just_pressed("restart"):
+		respawn()
+func respawn():
+	global_position=spawn_position
+	velocity=Vector2.ZERO
+	leaf.hide()
+	

@@ -1,14 +1,46 @@
 [gd_scene format=3 uid="uid://djk58iarwbaxi"]
 
+[ext_resource type="Script" uid="uid://duyoorq6md328" path="res://Scenes/goal.gd" id="1_bmg24"]
 [ext_resource type="Script" uid="uid://dwya1g18wryf5" path="res://Scenes/player.gd" id="1_elqy3"]
+[ext_resource type="Texture2D" uid="uid://db2mp4ooijolf" path="res://Assets/player.png" id="2_cb28b"]
+[ext_resource type="Texture2D" uid="uid://dc8nbuirm3u" path="res://Assets/leaf.png" id="4_2nwx6"]
+[ext_resource type="Script" uid="uid://5io4pyxj2gfu" path="res://Scenes/thorns.gd" id="5_ac1qh"]
+[ext_resource type="Texture2D" uid="uid://cdvjr6loubmj1" path="res://Assets/Thorns.png" id="5_xi488"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
+size = Vector2(34, 125)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ce5me"]
 size = Vector2(368, 29)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2tox5"]
-size = Vector2(24, 46)
+size = Vector2(36, 53)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x6n8h"]
+size = Vector2(99, 29)
 
 [node name="Glide" type="Node2D" unique_id=1944126329]
+
+[node name="Goal" type="Area2D" parent="." unique_id=1956830632]
+script = ExtResource("1_bmg24")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goal" unique_id=1228568405]
+position = Vector2(1081, 442.5)
+shape = SubResource("RectangleShape2D_gx7ph")
+
+[node name="ColorRect" type="ColorRect" parent="Goal" unique_id=1178635007]
+offset_left = 1061.0
+offset_top = 376.0
+offset_right = 1102.0
+offset_bottom = 513.0
+color = Color(2.9841065e-06, 0.7561597, 0.42354956, 1)
+
+[node name="Message" type="Label" parent="Goal" unique_id=622854818]
+offset_left = 1020.0
+offset_top = 349.0
+offset_right = 1143.0
+offset_bottom = 372.0
+text = "Glide Complete!"
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=12302396]
 
@@ -38,20 +70,37 @@ offset_bottom = 168.0
 [node name="Player" type="CharacterBody2D" parent="." unique_id=21014749]
 script = ExtResource("1_elqy3")
 
-[node name="Body" type="ColorRect" parent="Player" unique_id=1679670051]
-offset_left = 347.0
-offset_top = 92.0
-offset_right = 370.0
-offset_bottom = 138.0
-color = Color(0.6039727, 0.542108, 0, 1)
-
-[node name="Leaf" type="ColorRect" parent="Player" unique_id=307899381]
-offset_left = 327.0
-offset_top = 75.0
-offset_right = 391.0
-offset_bottom = 91.0
-color = Color(0.0332924, 0.58645326, 1.92523e-07, 1)
+[node name="Body" type="TextureRect" parent="Player" unique_id=1093270566]
+offset_left = 346.0
+offset_top = 80.0
+offset_right = 392.0
+offset_bottom = 137.0
+texture = ExtResource("2_cb28b")
+expand_mode = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1309608925]
-position = Vector2(358, 115)
+position = Vector2(369, 110.5)
 shape = SubResource("RectangleShape2D_2tox5")
+
+[node name="Leaf" type="TextureRect" parent="Player" unique_id=2131717637]
+offset_left = 324.0
+offset_top = 50.0
+offset_right = 419.0
+offset_bottom = 83.0
+texture = ExtResource("4_2nwx6")
+expand_mode = 1
+
+[node name="Thorns" type="Area2D" parent="." unique_id=389654153]
+script = ExtResource("5_ac1qh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns" unique_id=355067003]
+position = Vector2(828.5, 491.5)
+shape = SubResource("RectangleShape2D_x6n8h")
+
+[node name="TextureRect" type="TextureRect" parent="Thorns" unique_id=902465399]
+offset_left = 778.0
+offset_top = 472.0
+offset_right = 879.0
+offset_bottom = 506.0
+texture = ExtResource("5_xi488")
+expand_mode = 1
