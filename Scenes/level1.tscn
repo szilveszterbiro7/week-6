@@ -171,10 +171,10 @@ texture = ExtResource("6_rqhku")
 expand_mode = 1
 
 [node name="Tutorial text" type="Label" parent="." unique_id=973306220]
-offset_left = 573.0
-offset_top = 146.0
-offset_right = 1099.0
-offset_bottom = 187.0
+offset_left = 113.0
+offset_top = 10.0
+offset_right = 672.0
+offset_bottom = 51.0
 theme_override_font_sizes/font_size = 25
 text = "A/D to move. Hold SPACE/W to jump and glide."
 

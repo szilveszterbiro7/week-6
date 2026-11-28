@@ -10,6 +10,7 @@ extends CharacterBody2D
 @onready var spawn_position:=global_position
 
 var has_key=false
+var in_wind=false
 
 func _ready()->void:
 	leaf.hide()
@@ -20,12 +21,16 @@ func _physics_process(delta: float)->void:
 		velocity.y=-jump_speed
 	else:
 		velocity.y+=gravity*delta
-	var gliding:=not is_on_floor() and velocity.y>0 and Input.is_action_pressed("jump")
+	var leaf_held=Input.is_action_pressed("jump")
+	var gliding:=not is_on_floor() and leaf_held and (velocity.y>0 or in_wind)
 	if gliding:
-		velocity.y=minf(velocity.y, glide_fall_speed)
+		if in_wind:
+			velocity.y=-220
+		else:
+			velocity.y=minf(velocity.y, glide_fall_speed)
 	move_and_slide()
 	leaf.visible=gliding and not is_on_floor()
-	if global_position.y>700 or Input.is_action_just_pressed("restart"):
+	if global_position.y>2000 or Input.is_action_just_pressed("restart"):
 		respawn()
 func respawn():
 	global_position=spawn_position
