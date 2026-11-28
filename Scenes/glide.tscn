@@ -17,7 +17,7 @@ size = Vector2(368, 29)
 size = Vector2(36, 53)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x6n8h"]
-size = Vector2(99, 29)
+size = Vector2(75, 24)
 
 [node name="Glide" type="Node2D" unique_id=1944126329]
 
@@ -94,13 +94,13 @@ expand_mode = 1
 script = ExtResource("5_ac1qh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns" unique_id=355067003]
-position = Vector2(828.5, 491.5)
+position = Vector2(826.5, 494)
 shape = SubResource("RectangleShape2D_x6n8h")
 
 [node name="TextureRect" type="TextureRect" parent="Thorns" unique_id=902465399]
-offset_left = 778.0
-offset_top = 472.0
-offset_right = 879.0
+offset_left = 789.0
+offset_top = 478.0
+offset_right = 864.0
 offset_bottom = 506.0
 texture = ExtResource("5_xi488")
 expand_mode = 1

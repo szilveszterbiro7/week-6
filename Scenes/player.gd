@@ -9,6 +9,8 @@ extends CharacterBody2D
 @onready var leaf: TextureRect=$Leaf
 @onready var spawn_position:=global_position
 
+var has_key=false
+
 func _ready()->void:
 	leaf.hide()
 func _physics_process(delta: float)->void:
