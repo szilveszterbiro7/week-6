@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://bd8lncud7vx6j" path="res://Scenes/key.gd" id="7_fpsp3"]
 [ext_resource type="Texture2D" uid="uid://b7pmri41m1ery" path="res://Assets/Key.png" id="8_wffsm"]
 [ext_resource type="Script" uid="uid://b7uev1lqeghk3" path="res://Scenes/wind.gd" id="9_h3ll2"]
+[ext_resource type="Script" uid="uid://bamn3w77h0w42" path="res://Scenes/wind_visual.gd" id="10_csbjj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
 size = Vector2(34, 102)
@@ -417,7 +418,7 @@ offset_right = 493.0
 offset_bottom = -159.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 20
-text = "Use windbursts to make  you glide higher!"
+text = "Use up bursts to make  you glide higher!"
 
 [node name="Wind" type="Area2D" parent="." unique_id=1017631947]
 script = ExtResource("9_h3ll2")
@@ -427,8 +428,9 @@ position = Vector2(296, 24.5)
 shape = SubResource("RectangleShape2D_fn1ft")
 
 [node name="ColorRect" type="ColorRect" parent="Wind" unique_id=2076270490]
-offset_left = 249.0
+offset_left = 256.0
 offset_top = -88.0
-offset_right = 344.0
-offset_bottom = 138.0
+offset_right = 337.0
+offset_bottom = 137.0
 color = Color(0, 0.89411765, 0.9411765, 0.47058824)
+script = ExtResource("10_csbjj")
