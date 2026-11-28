@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://snabg6ed3tp8"]
 
 [ext_resource type="Script" uid="uid://duyoorq6md328" path="res://Scenes/goal.gd" id="1_1x0xh"]
+[ext_resource type="Texture2D" uid="uid://dkcvlx6ybl7ih" path="res://Assets/level3.png" id="1_h6p24"]
 [ext_resource type="Script" uid="uid://dwya1g18wryf5" path="res://Scenes/player.gd" id="2_h3ll2"]
 [ext_resource type="Texture2D" uid="uid://db2mp4ooijolf" path="res://Assets/player.png" id="3_csbjj"]
 [ext_resource type="Texture2D" uid="uid://dc8nbuirm3u" path="res://Assets/leaf.png" id="4_h6p24"]
@@ -25,24 +26,44 @@ size = Vector2(75, 24)
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_ce5me"]
 a = Vector2(-2, 1416)
-b = Vector2(-3, -48)
+b = Vector2(22, -3530)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ce5me"]
 radius = 23.021729
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c8o5i"]
-size = Vector2(20, 461)
+size = Vector2(21, 1444.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dac6y"]
 size = Vector2(135, 21)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fn1ft"]
-size = Vector2(80, 223)
+size = Vector2(80, 284)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vn7r1"]
+size = Vector2(80, 506)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h6p24"]
+size = Vector2(80, 763)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwkqt"]
+size = Vector2(80, 1806)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_2tox5"]
+a = Vector2(2220, 607)
+b = Vector2(-553, 498)
 
 [node name="Level3" type="Node2D" unique_id=1944126329]
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1079008461]
+offset_left = -718.0
+offset_top = -2062.0
+offset_right = 2065.0
+offset_bottom = 1168.0
+texture = ExtResource("1_h6p24")
+
 [node name="Goal" type="Area2D" parent="." unique_id=1956830632]
-position = Vector2(1772, 950)
+position = Vector2(1700, -1404)
 script = ExtResource("1_1x0xh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Goal" unique_id=1228568405]
@@ -64,6 +85,7 @@ offset_bottom = 42.0
 text = "Level Complete!"
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=12302396]
+position = Vector2(-657, 557)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=929628313]
 position = Vector2(208, 151.5)
@@ -77,7 +99,7 @@ offset_bottom = 168.0
 color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1366754949]
-position = Vector2(522, 970)
+position = Vector2(287, -594)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=731462157]
 position = Vector2(208, 151.5)
@@ -91,7 +113,7 @@ offset_bottom = 168.0
 color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 
 [node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1784645439]
-position = Vector2(360, 647)
+position = Vector2(-166, 554)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1448372201]
 position = Vector2(208, 151.5)
@@ -104,8 +126,64 @@ offset_right = 393.0
 offset_bottom = 168.0
 color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 
+[node name="StaticBody2D22" type="StaticBody2D" parent="." unique_id=126722880]
+position = Vector2(1486, 611)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D22" unique_id=1489243199]
+position = Vector2(208, 151.5)
+shape = SubResource("RectangleShape2D_ce5me")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D22" unique_id=1951977683]
+offset_left = 23.0
+offset_top = 137.0
+offset_right = 393.0
+offset_bottom = 168.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="StaticBody2D23" type="StaticBody2D" parent="." unique_id=1202155644]
+position = Vector2(1380, -1165)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D23" unique_id=24425490]
+position = Vector2(208, 151.5)
+shape = SubResource("RectangleShape2D_ce5me")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D23" unique_id=1160143346]
+offset_left = 23.0
+offset_top = 137.0
+offset_right = 393.0
+offset_bottom = 168.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="StaticBody2D33" type="StaticBody2D" parent="." unique_id=2105588908]
+position = Vector2(521, -1787)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D33" unique_id=1540366404]
+position = Vector2(208, 151.5)
+shape = SubResource("RectangleShape2D_ce5me")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D33" unique_id=470377759]
+offset_left = 23.0
+offset_top = 137.0
+offset_right = 393.0
+offset_bottom = 168.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="StaticBody2D24" type="StaticBody2D" parent="." unique_id=1812775367]
+position = Vector2(1505, -1389)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D24" unique_id=1802683555]
+position = Vector2(208, 151.5)
+shape = SubResource("RectangleShape2D_ce5me")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D24" unique_id=656272487]
+offset_left = 23.0
+offset_top = 137.0
+offset_right = 393.0
+offset_bottom = 168.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
 [node name="StaticBody2D6" type="StaticBody2D" parent="." unique_id=246881479]
-position = Vector2(1572, 970)
+position = Vector2(-122, -310)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6" unique_id=508618466]
 position = Vector2(208, 151.5)
@@ -119,7 +197,7 @@ offset_bottom = 168.0
 color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=21014749]
-position = Vector2(-270, -1)
+position = Vector2(-820, 553)
 script = ExtResource("2_h3ll2")
 
 [node name="Body" type="TextureRect" parent="Player" unique_id=1093270566]
@@ -146,7 +224,7 @@ expand_mode = 1
 position = Vector2(370, 111)
 
 [node name="Thorns" type="Area2D" parent="." unique_id=389654153]
-position = Vector2(790, 680)
+position = Vector2(-40, 620)
 script = ExtResource("5_vn7r1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns" unique_id=355067003]
@@ -162,7 +240,7 @@ texture = ExtResource("6_vwkqt")
 expand_mode = 1
 
 [node name="Thorns4" type="Area2D" parent="." unique_id=920579025]
-position = Vector2(1548, 1036)
+position = Vector2(108, -512)
 script = ExtResource("5_vn7r1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns4" unique_id=1798743067]
@@ -171,14 +249,14 @@ shape = SubResource("RectangleShape2D_x6n8h")
 
 [node name="TextureRect" type="TextureRect" parent="Thorns4" unique_id=513243956]
 offset_left = 49.0
-offset_top = 43.0
+offset_top = 42.0
 offset_right = 124.0
-offset_bottom = 71.0
+offset_bottom = 70.0
 texture = ExtResource("6_vwkqt")
 expand_mode = 1
 
 [node name="Thorns5" type="Area2D" parent="." unique_id=1571843721]
-position = Vector2(1197, 1040)
+position = Vector2(78, -244)
 script = ExtResource("5_vn7r1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns5" unique_id=1088550115]
@@ -194,7 +272,7 @@ texture = ExtResource("6_vwkqt")
 expand_mode = 1
 
 [node name="Thorns6" type="Area2D" parent="." unique_id=1276336487]
-position = Vector2(735, 1036)
+position = Vector2(386, -527)
 script = ExtResource("5_vn7r1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns6" unique_id=1728163167]
@@ -209,8 +287,104 @@ offset_bottom = 71.0
 texture = ExtResource("6_vwkqt")
 expand_mode = 1
 
+[node name="Thorns7" type="Area2D" parent="." unique_id=608855971]
+position = Vector2(1575, -1322)
+script = ExtResource("5_vn7r1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns7" unique_id=1139592453]
+position = Vector2(86, 59)
+shape = SubResource("RectangleShape2D_x6n8h")
+
+[node name="TextureRect" type="TextureRect" parent="Thorns7" unique_id=375650408]
+offset_left = 49.0
+offset_top = 43.0
+offset_right = 124.0
+offset_bottom = 71.0
+texture = ExtResource("6_vwkqt")
+expand_mode = 1
+
+[node name="Thorns10" type="Area2D" parent="." unique_id=2024640004]
+position = Vector2(553, -1720)
+script = ExtResource("5_vn7r1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns10" unique_id=353972834]
+position = Vector2(86, 59)
+shape = SubResource("RectangleShape2D_x6n8h")
+
+[node name="TextureRect" type="TextureRect" parent="Thorns10" unique_id=1295788962]
+offset_left = 49.0
+offset_top = 43.0
+offset_right = 124.0
+offset_bottom = 71.0
+texture = ExtResource("6_vwkqt")
+expand_mode = 1
+
+[node name="Thorns8" type="Area2D" parent="." unique_id=417067804]
+position = Vector2(1450, -1099)
+script = ExtResource("5_vn7r1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns8" unique_id=26555184]
+position = Vector2(86, 59)
+shape = SubResource("RectangleShape2D_x6n8h")
+
+[node name="TextureRect" type="TextureRect" parent="Thorns8" unique_id=2140395081]
+offset_left = 49.0
+offset_top = 43.0
+offset_right = 124.0
+offset_bottom = 71.0
+texture = ExtResource("6_vwkqt")
+expand_mode = 1
+
+[node name="Thorns11" type="Area2D" parent="." unique_id=744748511]
+position = Vector2(1551, -240)
+script = ExtResource("5_vn7r1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns11" unique_id=468379933]
+position = Vector2(86, 59)
+shape = SubResource("RectangleShape2D_x6n8h")
+
+[node name="TextureRect" type="TextureRect" parent="Thorns11" unique_id=1154650104]
+offset_left = 49.0
+offset_top = 43.0
+offset_right = 124.0
+offset_bottom = 71.0
+texture = ExtResource("6_vwkqt")
+expand_mode = 1
+
+[node name="Thorns12" type="Area2D" parent="." unique_id=506335799]
+position = Vector2(1454, 155)
+script = ExtResource("5_vn7r1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns12" unique_id=641342669]
+position = Vector2(86, 59)
+shape = SubResource("RectangleShape2D_x6n8h")
+
+[node name="TextureRect" type="TextureRect" parent="Thorns12" unique_id=951386976]
+offset_left = 49.0
+offset_top = 43.0
+offset_right = 124.0
+offset_bottom = 71.0
+texture = ExtResource("6_vwkqt")
+expand_mode = 1
+
+[node name="Thorns9" type="Area2D" parent="." unique_id=1264997858]
+position = Vector2(563, -1161)
+script = ExtResource("5_vn7r1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns9" unique_id=397639963]
+position = Vector2(86, 59)
+shape = SubResource("RectangleShape2D_x6n8h")
+
+[node name="TextureRect" type="TextureRect" parent="Thorns9" unique_id=1970841007]
+offset_left = 49.0
+offset_top = 43.0
+offset_right = 124.0
+offset_bottom = 71.0
+texture = ExtResource("6_vwkqt")
+expand_mode = 1
+
 [node name="Thorns2" type="Area2D" parent="." unique_id=1175850732]
-position = Vector2(1973, -360)
+position = Vector2(903, 348)
 script = ExtResource("5_vn7r1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Thorns2" unique_id=1284464037]
@@ -226,19 +400,21 @@ texture = ExtResource("6_vwkqt")
 expand_mode = 1
 
 [node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=224548373]
+position = Vector2(-16, 47)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=141520907]
-position = Vector2(3, 0)
+position = Vector2(-701, -211)
 shape = SubResource("SegmentShape2D_ce5me")
 
 [node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=278408419]
+position = Vector2(2, -1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1455394764]
-position = Vector2(2127, -8)
+position = Vector2(2071, -194)
 shape = SubResource("SegmentShape2D_ce5me")
 
 [node name="Key" type="Area2D" parent="." unique_id=1107190948]
-position = Vector2(537, 1043)
+position = Vector2(887, -1778)
 script = ExtResource("7_fpsp3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Key" unique_id=161868563]
@@ -254,35 +430,35 @@ texture = ExtResource("8_wffsm")
 expand_mode = 1
 
 [node name="StaticBody2D7" type="StaticBody2D" parent="." unique_id=241236331]
-position = Vector2(934, 18)
+position = Vector2(1404, -800)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D7" unique_id=1588206500]
 offset_left = 98.0
 offset_top = 57.0
 offset_right = 118.0
-offset_bottom = 521.0
+offset_bottom = 1500.0
 color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D7" unique_id=12637308]
-position = Vector2(108, 289)
+position = Vector2(107.5, 779.25)
 shape = SubResource("RectangleShape2D_c8o5i")
 
 [node name="StaticBody2D9" type="StaticBody2D" parent="." unique_id=1533100227]
-position = Vector2(831, 78)
+position = Vector2(1558, -300)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D9" unique_id=1959048565]
-offset_left = 98.0
-offset_top = 57.0
+offset_left = 95.0
+offset_top = -513.0
 offset_right = 118.0
-offset_bottom = 521.0
+offset_bottom = 933.0
 color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D9" unique_id=728592422]
-position = Vector2(108, 289)
+position = Vector2(108, 207.5)
 shape = SubResource("RectangleShape2D_c8o5i")
 
 [node name="StaticBody2D8" type="StaticBody2D" parent="." unique_id=264154338]
-position = Vector2(730, 721)
+position = Vector2(215, 636)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D8" unique_id=1824837261]
 offset_left = 55.0
@@ -296,7 +472,7 @@ position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
 [node name="StaticBody2D10" type="StaticBody2D" parent="." unique_id=2057311717]
-position = Vector2(909, 690)
+position = Vector2(373, 612)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D10" unique_id=79113010]
 offset_left = 55.0
@@ -310,7 +486,7 @@ position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
 [node name="StaticBody2D13" type="StaticBody2D" parent="." unique_id=1129842947]
-position = Vector2(1348, 1081)
+position = Vector2(403, -263)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D13" unique_id=637886520]
 offset_left = 55.0
@@ -323,8 +499,22 @@ color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
+[node name="StaticBody2D18" type="StaticBody2D" parent="." unique_id=140096517]
+position = Vector2(44, -474)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D18" unique_id=1927653669]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D18" unique_id=1108650347]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
 [node name="StaticBody2D16" type="StaticBody2D" parent="." unique_id=1397462753]
-position = Vector2(1190, 1079)
+position = Vector2(622, -285)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D16" unique_id=379400722]
 offset_left = 55.0
@@ -338,7 +528,7 @@ position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
 [node name="StaticBody2D14" type="StaticBody2D" parent="." unique_id=2086170954]
-position = Vector2(1133, 1079)
+position = Vector2(1173, 350)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D14" unique_id=767927022]
 offset_left = 55.0
@@ -352,7 +542,7 @@ position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
 [node name="StaticBody2D15" type="StaticBody2D" parent="." unique_id=149101947]
-position = Vector2(960, 1078)
+position = Vector2(960, -348)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D15" unique_id=1937606478]
 offset_left = 55.0
@@ -365,8 +555,190 @@ color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
+[node name="StaticBody2D20" type="StaticBody2D" parent="." unique_id=1779561476]
+position = Vector2(1033, -859)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D20" unique_id=1872087747]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D20" unique_id=1163603507]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D21" type="StaticBody2D" parent="." unique_id=583465423]
+position = Vector2(1251, -841)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D21" unique_id=128596367]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D21" unique_id=1689703855]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D19" type="StaticBody2D" parent="." unique_id=412741436]
+position = Vector2(672, -968)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D19" unique_id=873143611]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D19" unique_id=1339985815]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D25" type="StaticBody2D" parent="." unique_id=2046864910]
+position = Vector2(1134, -1058)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D25" unique_id=474202370]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D25" unique_id=1757779798]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D26" type="StaticBody2D" parent="." unique_id=1688607884]
+position = Vector2(938, -1085)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D26" unique_id=2015326911]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D26" unique_id=1422442835]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D27" type="StaticBody2D" parent="." unique_id=1934549855]
+position = Vector2(758, -1117)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D27" unique_id=1891264032]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D27" unique_id=1076260261]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D28" type="StaticBody2D" parent="." unique_id=1278689917]
+position = Vector2(557, -1123)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D28" unique_id=937889127]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D28" unique_id=556687748]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D29" type="StaticBody2D" parent="." unique_id=1325376349]
+position = Vector2(364, -1124)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D29" unique_id=612984376]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D29" unique_id=1958173641]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D30" type="StaticBody2D" parent="." unique_id=797695018]
+position = Vector2(178, -1381)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D30" unique_id=584174830]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D30" unique_id=1855112459]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D31" type="StaticBody2D" parent="." unique_id=1552131232]
+position = Vector2(310, -1636)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D31" unique_id=470874120]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D31" unique_id=476629459]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D32" type="StaticBody2D" parent="." unique_id=933325727]
+position = Vector2(844, -1743)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D32" unique_id=1714182528]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D32" unique_id=1613082358]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D34" type="StaticBody2D" parent="." unique_id=575000570]
+position = Vector2(1030, -1693)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D34" unique_id=1102409226]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D34" unique_id=1625104866]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
+[node name="StaticBody2D35" type="StaticBody2D" parent="." unique_id=750755593]
+position = Vector2(1219, -1369)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D35" unique_id=1091911233]
+offset_left = 55.0
+offset_top = 31.0
+offset_right = 190.0
+offset_bottom = 52.0
+color = Color(0.3372549, 0.14901961, 0.02745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D35" unique_id=627034377]
+position = Vector2(122.5, 41.5)
+shape = SubResource("RectangleShape2D_dac6y")
+
 [node name="StaticBody2D11" type="StaticBody2D" parent="." unique_id=1114672880]
-position = Vector2(1094, 659)
+position = Vector2(542, 588)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D11" unique_id=2019064513]
 offset_left = 55.0
@@ -380,7 +752,7 @@ position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
 [node name="StaticBody2D12" type="StaticBody2D" parent="." unique_id=808327713]
-position = Vector2(1273, 634)
+position = Vector2(1001, 395)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D12" unique_id=1669615894]
 offset_left = 55.0
@@ -394,43 +766,154 @@ position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
 [node name="Label" type="Label" parent="." unique_id=2020989413]
-offset_left = 956.0
-offset_top = -133.0
-offset_right = 1020.0
-offset_bottom = 5.0
+offset_left = 1556.0
+offset_top = -705.0
+offset_right = 1620.0
+offset_bottom = -567.0
 theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
 theme_override_font_sizes/font_size = 100
 text = "⇩"
 
 [node name="Label2" type="Label" parent="." unique_id=1641691936]
-offset_left = 1552.0
-offset_top = 517.0
-offset_right = 1616.0
-offset_bottom = 655.0
+offset_left = 1554.0
+offset_top = -941.0
+offset_right = 1618.0
+offset_bottom = -803.0
 theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
 theme_override_font_sizes/font_size = 100
 text = "⇩"
 
-[node name="Label3" type="Label" parent="." unique_id=910605818]
-offset_left = 88.0
-offset_top = -201.0
-offset_right = 493.0
-offset_bottom = -159.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 20
-text = "Use up bursts to make  you glide higher!"
+[node name="Label3" type="Label" parent="." unique_id=1304581486]
+offset_left = 1300.0
+offset_top = -1766.0
+offset_right = 1364.0
+offset_bottom = -1628.0
+theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
+theme_override_font_sizes/font_size = 100
+text = "⇩"
 
 [node name="Wind" type="Area2D" parent="." unique_id=1017631947]
+position = Vector2(388, 482)
 script = ExtResource("9_h3ll2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Wind" unique_id=402367469]
-position = Vector2(296, 24.5)
+position = Vector2(296, -9)
 shape = SubResource("RectangleShape2D_fn1ft")
 
 [node name="ColorRect" type="ColorRect" parent="Wind" unique_id=2076270490]
 offset_left = 256.0
-offset_top = -88.0
+offset_top = -154.0
 offset_right = 337.0
 offset_bottom = 137.0
 color = Color(0, 0.89411765, 0.9411765, 0.47058824)
 script = ExtResource("10_csbjj")
+
+[node name="Wind3" type="Area2D" parent="." unique_id=255551622]
+position = Vector2(-356, -310)
+script = ExtResource("9_h3ll2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wind3" unique_id=780351796]
+position = Vector2(296, -9)
+shape = SubResource("RectangleShape2D_fn1ft")
+
+[node name="ColorRect" type="ColorRect" parent="Wind3" unique_id=1377151369]
+offset_left = 256.0
+offset_top = -154.0
+offset_right = 337.0
+offset_bottom = 137.0
+color = Color(0, 0.89411765, 0.9411765, 0.47058824)
+script = ExtResource("10_csbjj")
+
+[node name="Wind5" type="Area2D" parent="." unique_id=535206876]
+position = Vector2(196, -1230)
+script = ExtResource("9_h3ll2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wind5" unique_id=2012528530]
+position = Vector2(296, -9)
+shape = SubResource("RectangleShape2D_fn1ft")
+
+[node name="ColorRect" type="ColorRect" parent="Wind5" unique_id=522314501]
+offset_left = 256.0
+offset_top = -154.0
+offset_right = 337.0
+offset_bottom = 137.0
+color = Color(0, 0.89411765, 0.9411765, 0.47058824)
+script = ExtResource("10_csbjj")
+
+[node name="Wind7" type="Area2D" parent="." unique_id=2047483720]
+position = Vector2(-21, -1486)
+script = ExtResource("9_h3ll2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wind7" unique_id=1509513647]
+position = Vector2(296, -9)
+shape = SubResource("RectangleShape2D_fn1ft")
+
+[node name="ColorRect" type="ColorRect" parent="Wind7" unique_id=409017146]
+offset_left = 256.0
+offset_top = -154.0
+offset_right = 337.0
+offset_bottom = 137.0
+color = Color(0, 0.89411765, 0.9411765, 0.47058824)
+script = ExtResource("10_csbjj")
+
+[node name="Wind4" type="Area2D" parent="." unique_id=1220790770]
+position = Vector2(339, -590)
+script = ExtResource("9_h3ll2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wind4" unique_id=2075147683]
+position = Vector2(296, -120)
+shape = SubResource("RectangleShape2D_vn7r1")
+
+[node name="ColorRect" type="ColorRect" parent="Wind4" unique_id=1613308454]
+offset_left = 256.0
+offset_top = -373.0
+offset_right = 337.0
+offset_bottom = 137.0
+color = Color(0, 0.89411765, 0.9411765, 0.47058824)
+script = ExtResource("10_csbjj")
+
+[node name="Wind2" type="Area2D" parent="." unique_id=32463220]
+position = Vector2(1017, 243)
+script = ExtResource("9_h3ll2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wind2" unique_id=1085745666]
+position = Vector2(296, -245.5)
+shape = SubResource("RectangleShape2D_h6p24")
+
+[node name="ColorRect" type="ColorRect" parent="Wind2" unique_id=1887661787]
+offset_left = 256.0
+offset_top = -626.0
+offset_right = 337.0
+offset_bottom = 137.0
+color = Color(0, 0.89411765, 0.9411765, 0.47058824)
+script = ExtResource("10_csbjj")
+
+[node name="Wind6" type="Area2D" parent="." unique_id=1243736455]
+position = Vector2(1541, 608)
+script = ExtResource("9_h3ll2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wind6" unique_id=2080382115]
+position = Vector2(296, -767)
+shape = SubResource("RectangleShape2D_vwkqt")
+
+[node name="ColorRect" type="ColorRect" parent="Wind6" unique_id=1681833579]
+offset_left = 256.0
+offset_top = -1670.0
+offset_right = 337.0
+offset_bottom = 137.0
+color = Color(0, 0.89411765, 0.9411765, 0.47058824)
+script = ExtResource("10_csbjj")
+
+[node name="StaticBody2D17" type="StaticBody2D" parent="." unique_id=1570342333]
+position = Vector2(-150, 231)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D17" unique_id=2069353263]
+shape = SubResource("SegmentShape2D_2tox5")
+
+[node name="Label4" type="Label" parent="." unique_id=1375586343]
+offset_left = 190.0
+offset_top = 286.0
+offset_right = 630.0
+offset_bottom = 348.0
+theme_override_font_sizes/font_size = 30
+text = "Use up bursts to glide high up."
