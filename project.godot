@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 ButtonAudio="*uid://c3efah2vpvfxl"
 MusicManager="*uid://cefl5ndoeblal"
+GameSettings="*uid://bvgia2n1kfhs0"
 
 [display]
 

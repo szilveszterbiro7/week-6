@@ -22,7 +22,7 @@ texture = ExtResource("2_1ehe0")
 layout_mode = 0
 offset_right = 1154.0
 offset_bottom = 650.0
-color = Color(0, 0, 0, 0.47843137)
+color = Color(0, 0, 0, 0.5294118)
 
 [node name="Title" type="Label" parent="." unique_id=554579745]
 layout_mode = 0
@@ -74,13 +74,54 @@ horizontal_alignment = 1
 
 [node name="Options" type="VBoxContainer" parent="." unique_id=929106263]
 layout_mode = 0
+offset_left = 5.0
 offset_right = 1155.0
 offset_bottom = 650.0
+theme_override_constants/separation = 10
 
 [node name="Title" type="Label" parent="Options" unique_id=1724895391]
 layout_mode = 2
 theme_override_font_sizes/font_size = 70
 text = "Settings"
+horizontal_alignment = 1
+
+[node name="MusicLabel" type="Label" parent="Options" unique_id=91410445]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Music"
+horizontal_alignment = 1
+
+[node name="MusicVolume" type="HSlider" parent="Options" unique_id=1338174507]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+
+[node name="BrightnessLabel" type="Label" parent="Options" unique_id=142779390]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Brightness"
+horizontal_alignment = 1
+
+[node name="Brightness" type="HSlider" parent="Options" unique_id=1983792066]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+
+[node name="ControlsButton" type="Button" parent="Options" unique_id=1088295457]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Hide Controls"
+
+[node name="ControlsText" type="Label" parent="Options" unique_id=114201360]
+layout_mode = 2
+text = "A / D — Move left / right
+Space or W — Jump
+Hold Space or W in the air — Open the leaf
+Release to fold the leaf
+R — Respawn
+Esc — Pause / Resume
+
+Spikes kill you.
+Up bursts help you glide high up.
+There are no checkpoints."
 horizontal_alignment = 1
 
 [node name="Spacer" type="Control" parent="Options" unique_id=891630522]
