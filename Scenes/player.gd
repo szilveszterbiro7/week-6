@@ -1,5 +1,6 @@
 extends CharacterBody2D
 
+signal jumped
 
 @export var move_speed:=220
 @export var jump_speed:=400
@@ -14,11 +15,12 @@ var in_wind=false
 
 func _ready()->void:
 	leaf.hide()
-func _physics_process(delta: float)->void:
+func _physics_process(delta):
 	var direction:=Input.get_axis("left","right")
 	velocity.x=direction*move_speed
 	if is_on_floor() and Input.is_action_just_pressed("jump"):
 		velocity.y=-jump_speed
+		jumped.emit()
 	else:
 		velocity.y+=gravity*delta
 	var leaf_held=Input.is_action_pressed("jump")

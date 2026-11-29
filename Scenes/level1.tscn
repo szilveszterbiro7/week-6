@@ -226,3 +226,10 @@ offset_right = 123.0
 offset_bottom = 480.0
 text = "Exit"
 horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=2044513137]
+offset_left = 188.0
+offset_top = 175.0
+offset_right = 336.0
+offset_bottom = 198.0
+text = "Try to avoid spikes."

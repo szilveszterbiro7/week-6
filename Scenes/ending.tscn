@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://bcpcmi3ej1kq1"]
+
+[ext_resource type="Script" uid="uid://c1b5bw3oldmhc" path="res://Scenes/ending.gd" id="1_5jm55"]
+[ext_resource type="Texture2D" uid="uid://dqmi8tlms551y" path="res://Assets/ending.png" id="2_kg0jb"]
+[ext_resource type="Script" uid="uid://dwya1g18wryf5" path="res://Scenes/player.gd" id="3_ib4ol"]
+[ext_resource type="Texture2D" uid="uid://db2mp4ooijolf" path="res://Assets/player.png" id="4_bfdlc"]
+[ext_resource type="Texture2D" uid="uid://dc8nbuirm3u" path="res://Assets/leaf.png" id="5_8w7g3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2aa"]
+size = Vector2(36, 53)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ce5me"]
+size = Vector2(213, 26)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_ce5me"]
+a = Vector2(19, 194)
+b = Vector2(19, -14)
+
+[node name="Ending" type="Control" unique_id=801348922]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5jm55")
+
+[node name="Background" type="TextureRect" parent="." unique_id=33945487]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 648.0
+texture = ExtResource("2_kg0jb")
+
+[node name="Message" type="Label" parent="." unique_id=782169059]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 125.0
+offset_right = 456.0
+offset_bottom = 163.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 25
+text = "Press Space to return the last leaf."
+paragraph_separator = "\\"
+
+[node name="PlayAgain" type="Button" parent="." unique_id=937217444]
+layout_mode = 0
+offset_left = 275.0
+offset_top = 320.0
+offset_right = 697.0
+offset_bottom = 377.0
+theme_override_font_sizes/font_size = 35
+text = "PLAY AGAIN"
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=522596774]
+position = Vector2(426, 166)
+script = ExtResource("3_ib4ol")
+
+[node name="Body" type="TextureRect" parent="Player" unique_id=892091433]
+offset_left = 346.0
+offset_top = 80.0
+offset_right = 392.0
+offset_bottom = 137.0
+texture = ExtResource("4_bfdlc")
+expand_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1202781539]
+position = Vector2(369, 110.5)
+shape = SubResource("RectangleShape2D_hv2aa")
+
+[node name="Leaf" type="TextureRect" parent="Player" unique_id=745193729]
+offset_left = 324.0
+offset_top = 50.0
+offset_right = 419.0
+offset_bottom = 83.0
+texture = ExtResource("5_8w7g3")
+expand_mode = 1
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1931290556]
+position = Vector2(370, 111)
+enabled = false
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1294043711]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=957475186]
+position = Vector2(825.5, 317)
+shape = SubResource("RectangleShape2D_ce5me")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1519935860]
+position = Vector2(700, 146)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=315712351]
+shape = SubResource("SegmentShape2D_ce5me")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=97964186]
+position = Vector2(914, 153)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1116760045]
+shape = SubResource("SegmentShape2D_ce5me")

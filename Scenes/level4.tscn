@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cnvkbliqpwuxt" path="res://Assets/level4.png" id="1_21ycj"]
 [ext_resource type="Script" uid="uid://duyoorq6md328" path="res://Scenes/goal.gd" id="2_egqhl"]
-[ext_resource type="PackedScene" uid="uid://by7mpkai0vx7a" path="res://Scenes/level_intro3.tscn" id="3_e7bnd"]
+[ext_resource type="PackedScene" uid="uid://bcpcmi3ej1kq1" path="res://Scenes/ending.tscn" id="3_e7bnd"]
 [ext_resource type="Script" uid="uid://dwya1g18wryf5" path="res://Scenes/player.gd" id="4_a6t2m"]
 [ext_resource type="Script" uid="uid://b7uev1lqeghk3" path="res://Scenes/wind.gd" id="4_e7bnd"]
 [ext_resource type="Script" uid="uid://bamn3w77h0w42" path="res://Scenes/wind_visual.gd" id="5_a6t2m"]
@@ -60,7 +60,7 @@ size = Vector2(33, 557.5)
 size = Vector2(33, 474)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fn1ft"]
-size = Vector2(32, 408)
+size = Vector2(32, 575)
 
 [node name="Level4" type="Node2D" unique_id=1944126329]
 
@@ -1118,18 +1118,18 @@ position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
 [node name="Label" type="Label" parent="." unique_id=2020989413]
-offset_left = 653.0
-offset_top = -201.0
-offset_right = 717.0
-offset_bottom = -63.0
+offset_left = 726.0
+offset_top = -180.0
+offset_right = 790.0
+offset_bottom = -42.0
 theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
 theme_override_font_sizes/font_size = 100
 text = "⇩"
 
 [node name="Label2" type="Label" parent="." unique_id=1641691936]
-offset_left = 2322.0
+offset_left = 2314.0
 offset_top = 98.0
-offset_right = 2386.0
+offset_right = 2378.0
 offset_bottom = 236.0
 theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
 theme_override_font_sizes/font_size = 100
@@ -1168,11 +1168,11 @@ position = Vector2(2387, 310)
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D45" unique_id=1913492720]
 offset_left = 54.0
-offset_top = -8.0
+offset_top = -175.0
 offset_right = 87.0
 offset_bottom = 400.0
 color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D45" unique_id=2003172529]
-position = Vector2(71, 196)
+position = Vector2(71, 112.5)
 shape = SubResource("RectangleShape2D_fn1ft")
