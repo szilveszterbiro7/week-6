@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://cdvjr6loubmj1" path="res://Assets/Thorns.png" id="6_rqhku"]
 [ext_resource type="Texture2D" uid="uid://b7pmri41m1ery" path="res://Assets/Key.png" id="7_2a60c"]
 [ext_resource type="Script" uid="uid://bd8lncud7vx6j" path="res://Scenes/key.gd" id="7_4iphx"]
+[ext_resource type="PackedScene" uid="uid://cfeeofpm4pwha" path="res://Scenes/pause_menu.tscn" id="10_bs12r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
 size = Vector2(34, 102)
@@ -32,10 +33,10 @@ radius = 25.298222
 [node name="Glide" type="Node2D" unique_id=1944126329]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1486540311]
-offset_left = -1419.0
-offset_top = -816.0
-offset_right = 1748.0
-offset_bottom = 1200.0
+offset_left = -4397.0
+offset_top = -3378.0
+offset_right = 4867.0
+offset_bottom = 3414.0
 color = Color(0.5597841, 0.46382445, 0.113611765, 1)
 
 [node name="Goal" type="Area2D" parent="." unique_id=1956830632]
@@ -233,3 +234,5 @@ offset_top = 175.0
 offset_right = 336.0
 offset_bottom = 198.0
 text = "Try to avoid spikes."
+
+[node name="PauseMenu" parent="." unique_id=1371212598 instance=ExtResource("10_bs12r")]

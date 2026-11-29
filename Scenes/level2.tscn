@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://cdvjr6loubmj1" path="res://Assets/Thorns.png" id="6_vn460"]
 [ext_resource type="Script" uid="uid://bd8lncud7vx6j" path="res://Scenes/key.gd" id="7_r8hce"]
 [ext_resource type="Texture2D" uid="uid://b7pmri41m1ery" path="res://Assets/Key.png" id="8_ca0bt"]
+[ext_resource type="PackedScene" uid="uid://cfeeofpm4pwha" path="res://Scenes/pause_menu.tscn" id="11_mtqcm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
 size = Vector2(34, 102)
@@ -440,3 +441,5 @@ text = "⇩"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D17" unique_id=268854274]
 shape = SubResource("SegmentShape2D_2tox5")
+
+[node name="PauseMenu" parent="." unique_id=1371212598 instance=ExtResource("11_mtqcm")]

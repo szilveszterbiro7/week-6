@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://cdvjr6loubmj1" path="res://Assets/Thorns.png" id="8_ooiku"]
 [ext_resource type="Script" uid="uid://bd8lncud7vx6j" path="res://Scenes/key.gd" id="9_nesy5"]
 [ext_resource type="Texture2D" uid="uid://b7pmri41m1ery" path="res://Assets/Key.png" id="10_xhya1"]
+[ext_resource type="PackedScene" uid="uid://cfeeofpm4pwha" path="res://Scenes/pause_menu.tscn" id="13_a6t2m"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
 size = Vector2(34, 102)
@@ -1176,3 +1177,5 @@ color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D45" unique_id=2003172529]
 position = Vector2(71, 112.5)
 shape = SubResource("RectangleShape2D_fn1ft")
+
+[node name="PauseMenu" parent="." unique_id=1371212598 instance=ExtResource("13_a6t2m")]

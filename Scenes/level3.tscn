@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://b7pmri41m1ery" path="res://Assets/Key.png" id="8_wffsm"]
 [ext_resource type="Script" uid="uid://b7uev1lqeghk3" path="res://Scenes/wind.gd" id="9_h3ll2"]
 [ext_resource type="Script" uid="uid://bamn3w77h0w42" path="res://Scenes/wind_visual.gd" id="10_csbjj"]
+[ext_resource type="PackedScene" uid="uid://cfeeofpm4pwha" path="res://Scenes/pause_menu.tscn" id="13_vwkqt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
 size = Vector2(34, 102)
@@ -919,3 +920,5 @@ offset_right = 630.0
 offset_bottom = 348.0
 theme_override_font_sizes/font_size = 30
 text = "Use up bursts to glide high up."
+
+[node name="PauseMenu" parent="." unique_id=1371212598 instance=ExtResource("13_vwkqt")]
