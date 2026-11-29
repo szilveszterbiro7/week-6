@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dkcvlx6ybl7ih" path="res://Assets/level3.png" id="1_h6p24"]
 [ext_resource type="Script" uid="uid://dwya1g18wryf5" path="res://Scenes/player.gd" id="2_h3ll2"]
 [ext_resource type="Texture2D" uid="uid://db2mp4ooijolf" path="res://Assets/player.png" id="3_csbjj"]
+[ext_resource type="PackedScene" uid="uid://b8ftgyv5wl34a" path="res://Scenes/level_intro4.tscn" id="3_vn7r1"]
 [ext_resource type="Texture2D" uid="uid://dc8nbuirm3u" path="res://Assets/leaf.png" id="4_h6p24"]
 [ext_resource type="Script" uid="uid://5io4pyxj2gfu" path="res://Scenes/thorns.gd" id="5_vn7r1"]
 [ext_resource type="Texture2D" uid="uid://cdvjr6loubmj1" path="res://Assets/Thorns.png" id="6_vwkqt"]
@@ -59,12 +60,13 @@ b = Vector2(-553, 498)
 offset_left = -718.0
 offset_top = -2062.0
 offset_right = 2065.0
-offset_bottom = 1168.0
+offset_bottom = 1161.0
 texture = ExtResource("1_h6p24")
 
 [node name="Goal" type="Area2D" parent="." unique_id=1956830632]
 position = Vector2(1700, -1404)
 script = ExtResource("1_1x0xh")
+next_level = ExtResource("3_vn7r1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Goal" unique_id=1228568405]
 position = Vector2(128, 104)

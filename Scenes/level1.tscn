@@ -31,6 +31,13 @@ radius = 25.298222
 
 [node name="Glide" type="Node2D" unique_id=1944126329]
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1486540311]
+offset_left = -1419.0
+offset_top = -816.0
+offset_right = 1748.0
+offset_bottom = 1200.0
+color = Color(0.5597841, 0.46382445, 0.113611765, 1)
+
 [node name="Goal" type="Area2D" parent="." unique_id=1956830632]
 position = Vector2(-992, 88)
 script = ExtResource("1_didp7")
@@ -204,3 +211,18 @@ offset_right = 1037.0
 offset_bottom = 309.0
 texture = ExtResource("7_2a60c")
 expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=1766969096]
+offset_left = 885.0
+offset_top = 197.0
+offset_right = 1133.0
+offset_bottom = 228.0
+text = "Pick up the key to open the exit."
+
+[node name="Label2" type="Label" parent="." unique_id=503079549]
+offset_left = 56.0
+offset_top = 457.0
+offset_right = 123.0
+offset_bottom = 480.0
+text = "Exit"
+horizontal_alignment = 1
