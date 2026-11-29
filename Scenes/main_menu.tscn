@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://r5egum07860u"]
+
+[ext_resource type="Script" uid="uid://cqwuettdj51b7" path="res://Scenes/main_menu.gd" id="1_48xlc"]
+[ext_resource type="Texture2D" uid="uid://dlgydn4qa0c47" path="res://Assets/MainMenu.png" id="2_1ehe0"]
+
+[node name="MainMenu" type="Control" unique_id=351438452]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_48xlc")
+
+[node name="Background" type="TextureRect" parent="." unique_id=514225491]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 646.0
+texture = ExtResource("2_1ehe0")
+
+[node name="Shade" type="ColorRect" parent="." unique_id=2142681677]
+layout_mode = 0
+offset_right = 1154.0
+offset_bottom = 650.0
+color = Color(0, 0, 0, 0.47843137)
+
+[node name="Title" type="Label" parent="." unique_id=554579745]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 28.0
+offset_right = 1150.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.12558362, 0.5584036, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 55
+text = "Leaf Glider"
+horizontal_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=779939924]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 199.0
+offset_right = 907.0
+offset_bottom = 427.0
+theme_override_constants/separation = 20
+
+[node name="Play" type="Button" parent="Buttons" unique_id=2011593122]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "PLAY"
+
+[node name="Settings" type="Button" parent="Buttons" unique_id=950980261]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "SETTINGS"
+
+[node name="Exit" type="Button" parent="Buttons" unique_id=1000888225]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "EXIT"
+
+[node name="Subtitle" type="Label" parent="." unique_id=1829886796]
+layout_mode = 0
+offset_top = 99.0
+offset_right = 1155.0
+offset_bottom = 144.0
+theme_override_colors/font_color = Color(0.43077853, 0.8759671, 7.70092e-07, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Glide high in the wind"
+horizontal_alignment = 1
+
+[node name="Options" type="VBoxContainer" parent="." unique_id=929106263]
+layout_mode = 0
+offset_right = 1155.0
+offset_bottom = 650.0
+
+[node name="Title" type="Label" parent="Options" unique_id=1724895391]
+layout_mode = 2
+theme_override_font_sizes/font_size = 70
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="Options" unique_id=891630522]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Back" type="Button" parent="Options" unique_id=485859205]
+custom_minimum_size = Vector2(140, 48)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "BACK"

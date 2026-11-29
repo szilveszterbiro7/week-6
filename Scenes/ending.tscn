@@ -39,18 +39,39 @@ offset_right = 456.0
 offset_bottom = 163.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 25
+theme_override_font_sizes/font_size = 30
 text = "Press Space to return the last leaf."
 paragraph_separator = "\\"
 
 [node name="PlayAgain" type="Button" parent="." unique_id=937217444]
 layout_mode = 0
-offset_left = 275.0
-offset_top = 320.0
-offset_right = 697.0
-offset_bottom = 377.0
+offset_left = 175.0
+offset_top = 311.0
+offset_right = 597.0
+offset_bottom = 368.0
 theme_override_font_sizes/font_size = 35
 text = "PLAY AGAIN"
+
+[node name="MainMenu" type="Button" parent="." unique_id=363831205]
+layout_mode = 0
+offset_left = 175.0
+offset_top = 393.0
+offset_right = 597.0
+offset_bottom = 450.0
+theme_override_font_sizes/font_size = 35
+text = "MAIN MENU
+"
+
+[node name="Exit" type="Button" parent="." unique_id=426402374]
+layout_mode = 0
+offset_left = 175.0
+offset_top = 475.0
+offset_right = 597.0
+offset_bottom = 532.0
+theme_override_font_sizes/font_size = 35
+text = "EXIT
+
+"
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=522596774]
 position = Vector2(426, 166)
