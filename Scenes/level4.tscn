@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://bd8lncud7vx6j" path="res://Scenes/key.gd" id="9_nesy5"]
 [ext_resource type="Texture2D" uid="uid://b7pmri41m1ery" path="res://Assets/Key.png" id="10_xhya1"]
 [ext_resource type="PackedScene" uid="uid://cfeeofpm4pwha" path="res://Scenes/pause_menu.tscn" id="13_a6t2m"]
+[ext_resource type="Texture2D" uid="uid://daxlfdxsj2vcf" path="res://Assets/arrows.png" id="14_mg2ol"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
 size = Vector2(34, 102)
@@ -1118,24 +1119,6 @@ color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
-[node name="Label" type="Label" parent="." unique_id=2020989413]
-offset_left = 726.0
-offset_top = -180.0
-offset_right = 790.0
-offset_bottom = -42.0
-theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
-theme_override_font_sizes/font_size = 100
-text = "⇩"
-
-[node name="Label2" type="Label" parent="." unique_id=1641691936]
-offset_left = 2314.0
-offset_top = 98.0
-offset_right = 2378.0
-offset_bottom = 236.0
-theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
-theme_override_font_sizes/font_size = 100
-text = "⇩"
-
 [node name="StaticBody2D42" type="StaticBody2D" parent="." unique_id=1829545162]
 position = Vector2(2172, 311)
 
@@ -1179,3 +1162,13 @@ position = Vector2(71, 112.5)
 shape = SubResource("RectangleShape2D_fn1ft")
 
 [node name="PauseMenu" parent="." unique_id=1371212598 instance=ExtResource("13_a6t2m")]
+
+[node name="Arrows" type="Sprite2D" parent="." unique_id=1673616574]
+position = Vector2(769, -177)
+scale = Vector2(0.15527356, 0.16503918)
+texture = ExtResource("14_mg2ol")
+
+[node name="Arrows2" type="Sprite2D" parent="." unique_id=204073658]
+position = Vector2(2347, 168)
+scale = Vector2(0.15527356, 0.16503918)
+texture = ExtResource("14_mg2ol")

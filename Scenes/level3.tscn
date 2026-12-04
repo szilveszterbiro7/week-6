@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://b7uev1lqeghk3" path="res://Scenes/wind.gd" id="9_h3ll2"]
 [ext_resource type="Script" uid="uid://bamn3w77h0w42" path="res://Scenes/wind_visual.gd" id="10_csbjj"]
 [ext_resource type="PackedScene" uid="uid://cfeeofpm4pwha" path="res://Scenes/pause_menu.tscn" id="13_vwkqt"]
+[ext_resource type="Texture2D" uid="uid://daxlfdxsj2vcf" path="res://Assets/arrows.png" id="14_fpsp3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx7ph"]
 size = Vector2(34, 102)
@@ -768,33 +769,6 @@ color = Color(0.3372549, 0.14901961, 0.02745098, 1)
 position = Vector2(122.5, 41.5)
 shape = SubResource("RectangleShape2D_dac6y")
 
-[node name="Label" type="Label" parent="." unique_id=2020989413]
-offset_left = 1556.0
-offset_top = -705.0
-offset_right = 1620.0
-offset_bottom = -567.0
-theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
-theme_override_font_sizes/font_size = 100
-text = "⇩"
-
-[node name="Label2" type="Label" parent="." unique_id=1641691936]
-offset_left = 1554.0
-offset_top = -941.0
-offset_right = 1618.0
-offset_bottom = -803.0
-theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
-theme_override_font_sizes/font_size = 100
-text = "⇩"
-
-[node name="Label3" type="Label" parent="." unique_id=1304581486]
-offset_left = 1300.0
-offset_top = -1766.0
-offset_right = 1364.0
-offset_bottom = -1628.0
-theme_override_colors/font_color = Color(0.067209154, 0.90155953, 3.080368e-06, 1)
-theme_override_font_sizes/font_size = 100
-text = "⇩"
-
 [node name="Wind" type="Area2D" parent="." unique_id=1017631947]
 position = Vector2(388, 482)
 script = ExtResource("9_h3ll2")
@@ -922,3 +896,18 @@ theme_override_font_sizes/font_size = 30
 text = "Use up bursts to glide high up."
 
 [node name="PauseMenu" parent="." unique_id=1371212598 instance=ExtResource("13_vwkqt")]
+
+[node name="Arrows" type="Sprite2D" parent="." unique_id=781837301]
+position = Vector2(1586, -823)
+scale = Vector2(0.13574237, 0.13183594)
+texture = ExtResource("14_fpsp3")
+
+[node name="Arrows2" type="Sprite2D" parent="." unique_id=1341468385]
+position = Vector2(1586, -598)
+scale = Vector2(0.13574237, 0.13183594)
+texture = ExtResource("14_fpsp3")
+
+[node name="Arrows3" type="Sprite2D" parent="." unique_id=68578121]
+position = Vector2(1304, -1710.9999)
+scale = Vector2(0.13574237, 0.13183594)
+texture = ExtResource("14_fpsp3")
